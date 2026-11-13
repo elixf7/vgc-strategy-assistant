@@ -1,0 +1,35 @@
+# Horizontal Pod Autoscaler: adds and removes pods based on load (needs metrics-server in the cluster).
+# Plain Kubernetes can only scale on CPU and memory out of the box. This app mostly waits on the model
+# gateway, so the CPU target is set low. For request-based scaling like the Container Apps
+# deployment uses, see keda-scaledobject.yaml.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: vgc-rag
+  labels:
+    app: vgc-rag
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vgc-rag
+  minReplicas: 1
+  maxReplicas: 3                   # cost cap, same as Container Apps
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 40   # % of the 250m request; low because the app is I/O bound
+    - type: Resource
+      resource:
+        name: memory
+        target:
+          type: Utilization
+          averageUtilization: 75
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0      # add pods right away when load shows up
+    scaleDown:
+      stabilizationWindowSeconds: 300    # wait 5 minutes before removing pods, so it doesn't flap (same as ACA cooldown)

@@ -1,0 +1,55 @@
+Alias support enabled for version >= 1.1.0, please see https://aka.ms/acr/tasks/task-aliases for more information.
+Creating Docker network: acb_default_network, driver: 'bridge'
+Successfully set up Docker network: acb_default_network
+Setting up Docker configuration...
+Successfully set up Docker configuration
+Logging in to registry: data790live412294.azurecr.io
+Successfully logged into data790live412294.azurecr.io
+Executing step ID: acb_step_0. Timeout(sec): 1800, Working directory: '', Network: 'acb_default_network'
+Launching container with name: acb_step_0
+Unable to find image 'aquasec/trivy:0.58.1' locally
+0.58.1: Pulling from aquasec/trivy
+da9db072f522: Pulling fs layer
+98e9e9ec7735: Pulling fs layer
+6fef56ae8313: Pulling fs layer
+ed5bb6f43eff: Pulling fs layer
+ed5bb6f43eff: Waiting
+da9db072f522: Verifying Checksum
+da9db072f522: Download complete
+98e9e9ec7735: Verifying Checksum
+98e9e9ec7735: Download complete
+ed5bb6f43eff: Verifying Checksum
+ed5bb6f43eff: Download complete
+da9db072f522: Pull complete
+6fef56ae8313: Verifying Checksum
+6fef56ae8313: Download complete
+98e9e9ec7735: Pull complete
+6fef56ae8313: Pull complete
+ed5bb6f43eff: Pull complete
+Digest: sha256:ab70a02200597efa04748f210f793936eb647cbcdb0ea69cc30b226d6f5a22c7
+Status: Downloaded newer image for aquasec/trivy:0.58.1
+
+data790live412294.azurecr.io/rag-elixf:v2 (debian 13.7)
+=======================================================
+Total: 0 (HIGH: 0, CRITICAL: 0)
+
+
+Python (python-pkg)
+===================
+Total: 2 (HIGH: 2, CRITICAL: 0)
+
+┌───────────────────────────┬────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────────────────────┐
+│          Library          │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                            Title                             │
+├───────────────────────────┼────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ langchain-core (METADATA) │ CVE-2026-34070 │ HIGH     │ fixed  │ 0.3.86            │ 1.2.22        │ langchain: path traversal in legacy load_prompt functions in │
+│                           │                │          │        │                   │               │ langchain-core                                               │
+│                           │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-34070                   │
+├───────────────────────────┼────────────────┤          │        ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ setuptools                │ CVE-2025-47273 │          │        │ 70.3.0            │ 78.1.1        │ setuptools: Path Traversal Vulnerability in setuptools       │
+│                           │                │          │        │                   │               │ PackageIndex                                                 │
+│                           │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2025-47273                   │
+└───────────────────────────┴────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────────────┘
+Successfully executed container: acb_step_0
+Step ID: acb_step_0 marked as successful (elapsed time in seconds: 16.763395)
+
+Run ID: ca6 was successful after 19s

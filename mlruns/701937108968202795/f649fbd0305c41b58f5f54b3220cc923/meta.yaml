@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/elifried/code_coursework/DATA 790/vgc-rag-milestone1/mlruns/701937108968202795/f649fbd0305c41b58f5f54b3220cc923/artifacts
+end_time: 1794602366824
+entry_point_name: ''
+experiment_id: '701937108968202795'
+lifecycle_stage: active
+run_id: f649fbd0305c41b58f5f54b3220cc923
+run_name: monitor-last-3h
+run_uuid: f649fbd0305c41b58f5f54b3220cc923
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794602366791
+status: 3
+tags: []
+user_id: elifried

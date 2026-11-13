@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/elifried/code_coursework/DATA 790/vgc-rag-milestone1/mlruns/701937108968202795/5ce3fc59fb6c431f8ed9e121d28e6d73/artifacts
+end_time: 1794602361269
+entry_point_name: ''
+experiment_id: '701937108968202795'
+lifecycle_stage: active
+run_id: 5ce3fc59fb6c431f8ed9e121d28e6d73
+run_name: load-test-rag-elixf--v2
+run_uuid: 5ce3fc59fb6c431f8ed9e121d28e6d73
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794602361219
+status: 3
+tags: []
+user_id: elifried

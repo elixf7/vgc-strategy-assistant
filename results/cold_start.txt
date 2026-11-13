@@ -1,0 +1,5 @@
+Cold start test, 0.5 vCPU / 1 GiB revision (rag-elixf--v2-small), 2026-11-13
+replicas before: 0 at 15:46:25
+request 1: 27.975593s (HTTP 200)
+request 2: 0.085842s (HTTP 200)
+

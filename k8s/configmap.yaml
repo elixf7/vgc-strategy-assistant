@@ -1,0 +1,11 @@
+# Non-secret settings for the VGC RAG API (Cloud Deployment Project).
+# Same idea as the Container Apps env vars: one image, settings passed in at deploy time.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: vgc-rag-config
+  labels:
+    app: vgc-rag
+data:
+  OWNER: "elixf"
+  APP_VERSION: "v2"

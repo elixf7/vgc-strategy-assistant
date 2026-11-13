@@ -1,0 +1,15 @@
+# Everything the API container needs (Cloud Deployment Project).
+# requirements.txt stays as-is for the milestone notebooks; these pins were bumped after the Trivy scan.
+langchain==0.3.30                 # was 0.3.14 (CVE fixed in 0.3.30)
+langchain-core==0.3.86            # was 0.3.63 (critical CVE fixed in 0.3.81)
+langchain-community==0.3.31       # was 0.3.14 (CVE fixed in 0.3.27)
+langchain-openai==0.3.35          # was 0.2.14, needed to match the newer langchain-core
+langchain-text-splitters==0.3.11  # was 0.3.8 (CVE fixed in 0.3.9)
+chromadb==0.5.23                  # no fixed version yet, accepted risk (see results/scans)
+openai==1.109.1
+python-dotenv==1.0.1
+numpy==1.26.4
+
+# Web server
+fastapi==0.162.5                  # was 0.115.6, newer fastapi pulls in the patched starlette
+uvicorn==0.34.0

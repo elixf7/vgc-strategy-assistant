@@ -1,0 +1,15 @@
+# Service: one stable address in front of however many pods the HPA is running.
+# LoadBalancer gives a public IP on a cloud cluster (AKS/EKS/GKE); port 80 outside, 8000 in the container.
+apiVersion: v1
+kind: Service
+metadata:
+  name: vgc-rag
+  labels:
+    app: vgc-rag
+spec:
+  type: LoadBalancer
+  selector:
+    app: vgc-rag
+  ports:
+    - port: 80
+      targetPort: 8000

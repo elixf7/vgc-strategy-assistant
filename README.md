@@ -114,3 +114,75 @@ Not covered: LLM03 Supply Chain (only pinned versions in `requirements.txt`) and
 
 - The API key lives only in `.env`, which is gitignored. `.env.example` has a placeholder.
 - The system is not deployed yet, so there is no public endpoint or API key check to review (Module 11).
+
+---
+
+# Cloud Deployment (Lab 11)
+
+The defended Self-RAG served as a web API in a container on **Azure Container Apps**, with
+HTTP auto-scaling and monitoring. The pipeline code is unchanged; `app.py` wraps it.
+
+Live: https://rag-elixf.icycliff-92d32f99.eastus.azurecontainerapps.io (`/ask` needs the `X-API-Key` header)
+
+## Files
+
+```
+app.py               FastAPI API: GET /, GET /healthz, POST /ask, GET /stats; one JSON log line per request
+Dockerfile           python:3.11-slim, packages layer first (caching), non-root user, no keys in the image
+.dockerignore        keeps .env, notebooks, results, and planted docs out of the image
+requirements-api.txt fastapi + uvicorn on top of requirements.txt
+deploy.sh            az acr build + az containerapp create (1 vCPU / 2 GiB, 1 to 3 replicas, secrets, tags)
+```
+
+## Run Locally
+
+```bash
+docker build -t vgc-rag-api:local .
+docker run -p 8000:8000 --env-file .env -e APP_API_KEY=local-test vgc-rag-api:local
+curl -X POST localhost:8000/ask -H "Content-Type: application/json" -H "X-API-Key: local-test" \
+  -d '{"question": "What is a Fire Water Grass core?"}'
+```
+
+## Deploy
+
+```bash
+az login
+bash deploy.sh
+```
+
+---
+
+# Cloud Deployment Project
+
+The Lab 11 deployment grown into a monitored, auto-scaling service with a release process.
+
+**DEPLOYMENT REPORT:** [docs/DEPLOYMENT_REPORT.md](docs/DEPLOYMENT_REPORT.md) (PDF: `docs/Cloud_Deployment_Report_Fried_Eli.pdf`)
+| **Runbook:** [docs/RUNBOOK.md](docs/RUNBOOK.md) | **Evidence notebook:** `cloud_deployment.ipynb`
+
+![Architecture](docs/architecture.png)
+
+## Files
+
+```
+app.py                 FastAPI API; logs tokens, model calls, cost, latency, refusals per request
+Dockerfile             multi-stage build, layer caching, non-root, OS and Python security patches
+requirements-api.txt   container dependencies, pinned and bumped after the Trivy scan
+deploy.sh              first deploy: build in Azure + create the container app
+release.sh             new version: build, Trivy scan gate, deploy at 0% traffic with a private test URL
+alerts.sh              Azure Monitor alerts: 5xx errors, stuck at max scale, LLM latency/cost (log query)
+monitor.py             monitoring job: LLM metrics, alert check, dashboard, MLflow run
+k8s/                   Deployment, Service, ConfigMap, HPA, optional KEDA ScaledObject, schema validator
+cloud_deployment.ipynb deployment checks, scan results, load tests at two sizes, monitoring, cost analysis
+results/scans/         Trivy reports for v1 and v2
+mlruns/                MLflow runs (load tests and monitoring)
+docs/                  report, runbook, architecture diagram
+```
+
+## Common Commands
+
+```bash
+bash release.sh v3                 # ship a new version at 0% traffic (see the runbook to promote it)
+python monitor.py 24               # LLM metrics, alert check, dashboard for the last 24 hours
+mlflow ui                          # compare load tests and monitoring runs
+python k8s/validate_k8s.py         # check the Kubernetes files against the official schemas
+```

@@ -1,0 +1,7 @@
+VALID    configmap.yaml           ConfigMap
+VALID    deployment.yaml          Deployment
+VALID    hpa.yaml                 HorizontalPodAutoscaler
+VALID    keda-scaledobject.yaml   ScaledObject
+VALID    service.yaml             Service
+
+All manifests valid

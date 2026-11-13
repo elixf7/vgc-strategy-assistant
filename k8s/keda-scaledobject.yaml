@@ -1,0 +1,20 @@
+# Optional: request-based autoscaling with KEDA, the same engine Azure Container Apps uses under the hood.
+# Scales on requests per second to the app (a custom metric) instead of CPU, and can scale to zero.
+# Needs KEDA and Prometheus installed in the cluster; use this INSTEAD of hpa.yaml, not with it.
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: vgc-rag
+spec:
+  scaleTargetRef:
+    name: vgc-rag
+  minReplicaCount: 0               # scale to zero when idle (cost)
+  maxReplicaCount: 3               # cost cap
+  cooldownPeriod: 300              # 5 quiet minutes before scaling down to zero
+  triggers:
+    - type: prometheus
+      metadata:
+        serverAddress: http://prometheus-server.monitoring.svc:80
+        # Requests per second hitting the service, from the ingress controller's metrics
+        query: sum(rate(nginx_ingress_controller_requests{service="vgc-rag"}[1m]))
+        threshold: "0.3"           # about 2 requests in flight per pod at ~6s per answer

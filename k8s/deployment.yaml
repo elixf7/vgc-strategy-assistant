@@ -1,0 +1,69 @@
+# Kubernetes Deployment for the VGC RAG API (Cloud Deployment Project).
+# Runs the same image that Azure Container Apps runs, so it can move to AKS, EKS, or GKE.
+# The keys come from a Secret made by hand, never from a file in the repo:
+#   kubectl create secret generic vgc-rag-secrets \
+#     --from-literal=UNC_AI_API_KEY=... --from-literal=APP_API_KEY=...
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vgc-rag
+  labels:
+    app: vgc-rag
+spec:
+  replicas: 1                      # starting count; the HPA in hpa.yaml takes over from here
+  selector:
+    matchLabels:
+      app: vgc-rag
+  strategy:
+    type: RollingUpdate            # new versions roll out one pod at a time
+    rollingUpdate:
+      maxUnavailable: 0            # never drop below the current capacity during a release
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: vgc-rag
+    spec:
+      containers:
+        - name: api
+          image: data790live412294.azurecr.io/rag-elixf:v2
+          ports:
+            - containerPort: 8000
+          # Settings from the ConfigMap, keys from the Secret
+          envFrom:
+            - configMapRef:
+                name: vgc-rag-config
+            - secretRef:
+                name: vgc-rag-secrets
+          # Right-sized from the load test: under 0.1 vCPU and about 250 MB used per replica under load
+          resources:
+            requests:              # what the scheduler reserves (and what the HPA % is measured against)
+              cpu: 250m
+              memory: 512Mi
+            limits:                # hard cap per pod
+              cpu: 500m
+              memory: 1Gi
+          # Startup probe: give the vector index up to 60s to build before the other probes start
+          startupProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+            periodSeconds: 5
+            failureThreshold: 12
+          # Readiness: only send traffic to pods that answer /healthz
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+            periodSeconds: 10
+          # Liveness: restart a pod that stops answering
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+            periodSeconds: 30
+            failureThreshold: 3
+          # Container security: non-root user (from the Dockerfile), no privilege escalation
+          securityContext:
+            runAsNonRoot: true
+            allowPrivilegeEscalation: false

@@ -1,0 +1,243 @@
+event,replica,chunks,index_seconds,time,version,revision,seconds,cost_usd,prompt_tokens,completion_tokens,llm_calls,caught_by,refused,blocked
+ask,rag-elixf--v2-58c5b9775f-wkccb,,,2026-11-13 20:25:37.605995300+00:00,v2,rag-elixf--v2,6.58,0.0014564,2981.0,165.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:35.533288700+00:00,v2,rag-elixf--v2,7.15,0.0012596,2505.0,161.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:42.139867300+00:00,v2,rag-elixf--v2,5.0,0.001122,2401.0,101.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:42.139867300+00:00,v2,rag-elixf--v2,5.21,0.0013812000000000002,3021.0,108.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:43.184672700+00:00,v2,rag-elixf--v2,5.91,0.0013392,2828.0,130.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:43.184672700+00:00,v2,rag-elixf--v2,5.95,0.0018524,3719.0,228.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:43.184672700+00:00,v2,rag-elixf--v2,6.13,0.00103,2075.0,125.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:43.184672700+00:00,v2,rag-elixf--v2,6.25,0.0012636000000000001,2507.0,163.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:43.184672700+00:00,v2,rag-elixf--v2,6.41,0.0014944000000000001,2972.0,191.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:44.148897600+00:00,v2,rag-elixf--v2,7.17,0.001234,2409.0,169.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:44.148897600+00:00,v2,rag-elixf--v2,7.47,0.001582,3467.0,122.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:45.191382600+00:00,v2,rag-elixf--v2,8.12,0.001034,2025.0,140.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:48.384421600+00:00,v2,rag-elixf--v2,4.95,0.0013788,2835.0,153.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:48.384421600+00:00,v2,rag-elixf--v2,6.15,0.0014772,3121.0,143.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:48.384421600+00:00,v2,rag-elixf--v2,5.91,0.0016360000000000003,3410.0,170.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:49.320277700+00:00,v2,rag-elixf--v2,6.02,0.0012876,2567.0,163.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:49.320277700+00:00,v2,rag-elixf--v2,6.44,0.0013804,2723.0,182.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:49.320277700+00:00,v2,rag-elixf--v2,6.69,0.0015808,3396.0,139.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:50.210337200+00:00,v2,rag-elixf--v2,6.63,0.0014408000000000001,2946.0,164.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:50.210337200+00:00,v2,rag-elixf--v2,5.86,0.0015668000000000001,3337.0,145.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:51.310633200+00:00,v2,rag-elixf--v2,6.45,0.0013476,2817.0,138.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:51.310633200+00:00,v2,rag-elixf--v2,5.87,0.0016216000000000002,3410.0,161.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:51.310633200+00:00,v2,rag-elixf--v2,2.88,0.0005588,1373.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:52.296580600+00:00,v2,rag-elixf--v2,3.69,0.0005108,1253.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:52.296580600+00:00,v2,rag-elixf--v2,3.94,0.00044800000000000005,1096.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:53.171024400+00:00,v2,rag-elixf--v2,4.16,0.00043920000000000005,1074.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:53.171024400+00:00,v2,rag-elixf--v2,3.02,0.0004112,1004.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:56.390730+00:00,v2,rag-elixf--v2,6.04,0.0010220000000000001,2019.0,134.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:56.390730+00:00,v2,rag-elixf--v2,4.6,0.001128,2404.0,104.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:56.390730+00:00,v2,rag-elixf--v2,5.2,0.00103,2075.0,125.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:58.265461200+00:00,v2,rag-elixf--v2,5.9,0.0014544000000000002,2980.0,164.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:58.402726900+00:00,v2,rag-elixf--v2,5.67,0.0015660000000000001,3459.0,114.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:58.402726900+00:00,v2,rag-elixf--v2,6.28,0.0012596,2505.0,161.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:58.402726900+00:00,v2,rag-elixf--v2,5.4,0.0013992,3030.0,117.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:59.291371900+00:00,v2,rag-elixf--v2,9.17,0.0014744000000000003,2962.0,181.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:33:59.291371900+00:00,v2,rag-elixf--v2,6.73,0.0017804000000000001,3683.0,192.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:00.198414300+00:00,v2,rag-elixf--v2,6.92,0.0013532000000000001,2835.0,137.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:01.152414200+00:00,v2,rag-elixf--v2,5.39,0.0015868000000000002,3399.0,142.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:01.152414200+00:00,v2,rag-elixf--v2,6.31,0.0014752000000000003,3120.0,142.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:03.297043100+00:00,v2,rag-elixf--v2,7.29,0.00164,3412.0,172.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:03.297043100+00:00,v2,rag-elixf--v2,5.66,0.0013684,2717.0,176.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:05.523292300+00:00,v2,rag-elixf--v2,6.17,0.0013476,2817.0,138.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:05.523292300+00:00,v2,rag-elixf--v2,3.6,0.0005108,1253.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:05.523292300+00:00,v2,rag-elixf--v2,7.92,0.0012796,2563.0,159.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:06.134365+00:00,v2,rag-elixf--v2,3.99,0.0005588,1373.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:06.134365+00:00,v2,rag-elixf--v2,6.34,0.0016016000000000001,3400.0,151.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:06.167970200+00:00,v2,rag-elixf--v2,5.76,0.0014428000000000002,2947.0,165.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:06.167970200+00:00,v2,rag-elixf--v2,6.18,0.0013988000000000002,2845.0,163.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:06.167970200+00:00,v2,rag-elixf--v2,5.33,0.0015768000000000002,3342.0,150.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:07.268475900+00:00,v2,rag-elixf--v2,3.65,0.00043920000000000005,1074.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:07.268475900+00:00,v2,rag-elixf--v2,3.91,0.00044800000000000005,1096.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:07.268475900+00:00,v2,rag-elixf--v2,3.55,0.0004112,1004.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:09.187680500+00:00,v2,rag-elixf--v2,5.3,0.0014604000000000002,2955.0,174.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:11.019247300+00:00,v2,rag-elixf--v2,5.7,0.00103,2075.0,125.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:11.123142100+00:00,v2,rag-elixf--v2,5.93,0.001026,2021.0,136.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:12.241218200+00:00,v2,rag-elixf--v2,6.28,0.0011320000000000002,2406.0,106.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:12.241218200+00:00,v2,rag-elixf--v2,4.97,0.0013772,3019.0,106.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:13.199551300+00:00,v2,rag-elixf--v2,6.63,0.0012676000000000002,2509.0,165.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:14.233269800+00:00,v2,rag-elixf--v2,6.36,0.0017644,3675.0,184.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:14.233269800+00:00,v2,rag-elixf--v2,6.07,0.0013532000000000001,2835.0,137.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:14.233269800+00:00,v2,rag-elixf--v2,6.67,0.0014704,2988.0,172.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:15.190883100+00:00,v2,rag-elixf--v2,5.69,0.0014832,3124.0,146.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:16.363960400+00:00,v2,rag-elixf--v2,9.9,0.001582,3467.0,122.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:16.363960400+00:00,v2,rag-elixf--v2,5.63,0.001644,3414.0,174.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:17.494344+00:00,v2,rag-elixf--v2,6.09,0.0015868000000000002,3399.0,142.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:17.494344+00:00,v2,rag-elixf--v2,5.28,0.0013604,2713.0,172.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:18.170228800+00:00,v2,rag-elixf--v2,2.86,0.0005108,1253.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:18.170228800+00:00,v2,rag-elixf--v2,5.46,0.0013988000000000002,2845.0,163.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:18.170228800+00:00,v2,rag-elixf--v2,6.27,0.0012756,2561.0,157.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:19.215138500+00:00,v2,rag-elixf--v2,3.17,0.0005588,1373.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:19.215138500+00:00,v2,rag-elixf--v2,5.49,0.0013576,2822.0,143.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:19.215138500+00:00,v2,rag-elixf--v2,5.73,0.0014528000000000002,2952.0,170.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:20.250616+00:00,v2,rag-elixf--v2,4.85,0.0016416,3420.0,171.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:20.250616+00:00,v2,rag-elixf--v2,6.5,0.0015668000000000001,3337.0,145.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:20.250616+00:00,v2,rag-elixf--v2,3.18,0.00044800000000000005,1096.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:22.712642100+00:00,v2,rag-elixf--v2,3.29,0.0004112,1004.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:22.712642100+00:00,v2,rag-elixf--v2,4.44,0.00043920000000000005,1074.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:24.270465400+00:00,v2,rag-elixf--v2,5.66,0.0014664,2958.0,177.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:24.270465400+00:00,v2,rag-elixf--v2,4.9,0.0012676000000000002,2509.0,165.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:24.270465400+00:00,v2,rag-elixf--v2,4.92,0.00103,2075.0,125.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:25.137232600+00:00,v2,rag-elixf--v2,5.16,0.001106,2393.0,93.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:25.137232600+00:00,v2,rag-elixf--v2,6.0,0.001054,2035.0,150.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:26.411346700+00:00,v2,rag-elixf--v2,5.74,0.0015900000000000003,3471.0,126.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:26.411346700+00:00,v2,rag-elixf--v2,5.79,0.0013872,3024.0,111.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:28.295169800+00:00,v2,rag-elixf--v2,5.64,0.0013532000000000001,2835.0,137.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:29.160190900+00:00,v2,rag-elixf--v2,5.25,0.0014692000000000001,3117.0,139.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:29.160190900+00:00,v2,rag-elixf--v2,6.95,0.0017864,3686.0,195.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:30.155697900+00:00,v2,rag-elixf--v2,5.97,0.0016259999999999998,3405.0,165.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:31.202586+00:00,v2,rag-elixf--v2,6.62,0.0015808,3396.0,139.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:32.102358200+00:00,v2,rag-elixf--v2,6.04,0.0013988000000000002,2845.0,163.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:32.270896200+00:00,v2,rag-elixf--v2,6.85,0.0012716000000000001,2559.0,155.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:32.270896200+00:00,v2,rag-elixf--v2,6.32,0.0013564,2711.0,170.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:32.270896200+00:00,v2,rag-elixf--v2,11.8,0.0014704,2988.0,172.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:33.158946+00:00,v2,rag-elixf--v2,6.08,0.0014408000000000001,2946.0,164.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:33.158946+00:00,v2,rag-elixf--v2,5.58,0.0015788,3343.0,151.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:34.342721600+00:00,v2,rag-elixf--v2,3.45,0.0005484,1347.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:34.342721600+00:00,v2,rag-elixf--v2,5.39,0.0013556000000000002,2821.0,142.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:34.342721600+00:00,v2,rag-elixf--v2,3.6,0.0005404,1327.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:35.259667900+00:00,v2,rag-elixf--v2,5.8,0.0016276,3413.0,164.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:36.225500600+00:00,v2,rag-elixf--v2,4.55,0.00044800000000000005,1096.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:38.200519600+00:00,v2,rag-elixf--v2,5.7,0.001034,2077.0,127.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:39.105371900+00:00,v2,rag-elixf--v2,5.44,0.0010400000000000001,2028.0,143.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:39.239396400+00:00,v2,rag-elixf--v2,6.55,0.0014764,2963.0,182.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:40.294792300+00:00,v2,rag-elixf--v2,5.16,0.001602,3477.0,132.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:40.294792300+00:00,v2,rag-elixf--v2,5.24,0.0014524000000000002,2979.0,163.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:40.661922700+00:00,v2,rag-elixf--v2,6.72,0.00113,2405.0,105.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:40.689496900+00:00,v2,rag-elixf--v2,4.07,0.0004284,1047.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:40.689496900+00:00,v2,rag-elixf--v2,4.77,0.00045760000000000006,1120.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:41.546255900+00:00,v2,rag-elixf--v2,6.99,0.0012615999999999999,2506.0,162.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-crwx4,,,2026-11-13 20:34:41.585513600+00:00,v2,rag-elixf--v2,5.69,0.0013972,3029.0,116.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:43.104854+00:00,v2,rag-elixf--v2,6.11,0.0013311999999999998,2824.0,126.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:43.104854+00:00,v2,rag-elixf--v2,6.46,0.0018464000000000002,3716.0,225.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:44.276931900+00:00,v2,rag-elixf--v2,5.95,0.0014732000000000002,3119.0,141.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-crwx4,,,2026-11-13 20:34:44.974385500+00:00,v2,rag-elixf--v2,5.72,0.0015868000000000002,3399.0,142.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:45.207300200+00:00,v2,rag-elixf--v2,4.83,0.0014928,3128.0,151.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-crwx4,,,2026-11-13 20:34:45.622089+00:00,v2,rag-elixf--v2,6.92,0.001642,3413.0,173.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:46.176636300+00:00,v2,rag-elixf--v2,5.48,0.0013808000000000002,2836.0,154.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:47.184945800+00:00,v2,rag-elixf--v2,6.13,0.0013904,2728.0,187.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-crwx4,,,2026-11-13 20:34:47.539143200+00:00,v2,rag-elixf--v2,6.78,0.0014488,2950.0,168.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-crwx4,,,2026-11-13 20:34:48.793174100+00:00,v2,rag-elixf--v2,6.53,0.0015768000000000002,3342.0,150.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-9gsqr,,,2026-11-13 20:34:49.130761+00:00,v2,rag-elixf--v2,6.01,0.0013036,2795.0,116.0,8.0,none,False,False
+ask,rag-elixf--v2-58c5b9775f-k6tqv,,,2026-11-13 20:34:50.287851600+00:00,v2,rag-elixf--v2,6.72,0.0016276,3413.0,164.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:03.863280100+00:00,v2-small,rag-elixf--v2-small,5.13,0.0015960000000000002,3474.0,129.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:03.863280100+00:00,v2-small,rag-elixf--v2-small,5.21,0.001104,2392.0,92.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:04.638499100+00:00,v2-small,rag-elixf--v2-small,5.31,0.0014504000000000001,2978.0,162.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:04.638499100+00:00,v2-small,rag-elixf--v2-small,5.45,0.0010119999999999999,2014.0,129.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:04.638499100+00:00,v2-small,rag-elixf--v2-small,5.61,0.0014664,2958.0,177.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:04.638499100+00:00,v2-small,rag-elixf--v2-small,5.78,0.0013812000000000002,3021.0,108.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:04.638499100+00:00,v2-small,rag-elixf--v2-small,5.84,0.0012676000000000002,2509.0,165.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:04.638499100+00:00,v2-small,rag-elixf--v2-small,5.92,0.0017804000000000001,3683.0,192.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:04.638499100+00:00,v2-small,rag-elixf--v2-small,6.17,0.00103,2075.0,125.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:05.581160100+00:00,v2-small,rag-elixf--v2-small,6.26,0.0012268000000000001,2523.0,136.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:09.597526900+00:00,v2-small,rag-elixf--v2-small,5.56,0.0014852,3125.0,147.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:09.597526900+00:00,v2-small,rag-elixf--v2-small,5.5,0.0015888,3400.0,143.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:09.597526900+00:00,v2-small,rag-elixf--v2-small,5.49,0.00165,3417.0,177.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:11.078343500+00:00,v2-small,rag-elixf--v2-small,5.76,0.0014068000000000002,2929.0,147.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:11.078343500+00:00,v2-small,rag-elixf--v2-small,6.03,0.0013788,2835.0,153.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:11.842528300+00:00,v2-small,rag-elixf--v2-small,5.98,0.0016276,3413.0,164.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:11.842528300+00:00,v2-small,rag-elixf--v2-small,7.3,0.0013160000000000001,2662.0,157.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:11.842528300+00:00,v2-small,rag-elixf--v2-small,6.95,0.0015788,3343.0,151.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:12.628039+00:00,v2-small,rag-elixf--v2-small,3.1,0.00047720000000000005,1169.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:12.628039+00:00,v2-small,rag-elixf--v2-small,7.89,0.0013056,2796.0,117.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:13.767915700+00:00,v2-small,rag-elixf--v2-small,3.69,0.0005484,1347.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:13.767915700+00:00,v2-small,rag-elixf--v2-small,2.97,0.0004904,1202.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:14.615890900+00:00,v2-small,rag-elixf--v2-small,9.54,0.0013824,2724.0,183.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:14.615890900+00:00,v2-small,rag-elixf--v2-small,4.39,0.0005244000000000001,1287.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:16.621916+00:00,v2-small,rag-elixf--v2-small,5.05,0.00103,2075.0,125.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:16.977373500+00:00,v2-small,rag-elixf--v2-small,5.02,0.00047880000000000004,1173.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:17.601213+00:00,v2-small,rag-elixf--v2-small,4.79,0.001106,2393.0,93.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:17.601213+00:00,v2-small,rag-elixf--v2-small,6.05,0.0014604000000000002,2955.0,174.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:18.774763300+00:00,v2-small,rag-elixf--v2-small,6.83,0.0010500000000000002,2033.0,148.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:19.605128+00:00,v2-small,rag-elixf--v2-small,5.72,0.0015960000000000002,3474.0,129.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:19.605128+00:00,v2-small,rag-elixf--v2-small,6.24,0.0014604000000000002,2983.0,167.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:20.631694100+00:00,v2-small,rag-elixf--v2-small,6.29,0.0014012000000000002,3031.0,118.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:20.631694100+00:00,v2-small,rag-elixf--v2-small,6.52,0.0017924000000000002,3689.0,198.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:22.204838200+00:00,v2-small,rag-elixf--v2-small,9.0,0.0012576000000000002,2504.0,160.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:22.601337200+00:00,v2-small,rag-elixf--v2-small,6.56,0.0012308,2525.0,138.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:22.601337200+00:00,v2-small,rag-elixf--v2-small,5.47,0.00166,3422.0,182.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:23.818363400+00:00,v2-small,rag-elixf--v2-small,6.25,0.0014852,3125.0,147.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:24.643107200+00:00,v2-small,rag-elixf--v2-small,5.69,0.00132,2664.0,159.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:25.743339700+00:00,v2-small,rag-elixf--v2-small,6.35,0.0013864,2726.0,185.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:25.743339700+00:00,v2-small,rag-elixf--v2-small,5.76,0.0013128000000000003,2802.0,120.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:26.584777100+00:00,v2-small,rag-elixf--v2-small,3.42,0.00047720000000000005,1169.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:27.642584900+00:00,v2-small,rag-elixf--v2-small,6.29,0.0016248000000000002,3366.0,174.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:27.642584900+00:00,v2-small,rag-elixf--v2-small,9.49,0.0015768000000000002,3394.0,137.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:28.629484700+00:00,v2-small,rag-elixf--v2-small,5.21,0.0005484,1347.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:28.629484700+00:00,v2-small,rag-elixf--v2-small,6.32,0.0013196,2803.0,124.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:28.629484700+00:00,v2-small,rag-elixf--v2-small,6.03,0.0016256,3412.0,163.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:28.629484700+00:00,v2-small,rag-elixf--v2-small,8.38,0.0014627999999999998,2957.0,175.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:29.615221600+00:00,v2-small,rag-elixf--v2-small,4.07,0.0004904,1202.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:30.615383600+00:00,v2-small,rag-elixf--v2-small,5.49,0.0005244000000000001,1287.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:30.615383600+00:00,v2-small,rag-elixf--v2-small,4.43,0.00047880000000000004,1173.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:32.640247900+00:00,v2-small,rag-elixf--v2-small,5.4,0.0010500000000000002,2033.0,148.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:32.640247900+00:00,v2-small,rag-elixf--v2-small,4.44,0.001128,2404.0,104.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:32.640247900+00:00,v2-small,rag-elixf--v2-small,5.14,0.00103,2075.0,125.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:33.705202900+00:00,v2-small,rag-elixf--v2-small,4.93,0.0012656000000000002,2508.0,164.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:34.674669700+00:00,v2-small,rag-elixf--v2-small,5.04,0.0013992,3030.0,117.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:35.671521100+00:00,v2-small,rag-elixf--v2-small,5.42,0.0012008,2510.0,123.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:35.671521100+00:00,v2-small,rag-elixf--v2-small,5.48,0.0017684000000000003,3677.0,186.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:35.671521100+00:00,v2-small,rag-elixf--v2-small,6.35,0.001554,3453.0,108.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:36.614598+00:00,v2-small,rag-elixf--v2-small,7.35,0.0014444000000000002,2975.0,159.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:36.614598+00:00,v2-small,rag-elixf--v2-small,9.72,0.0014604000000000002,2955.0,174.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:37.641232300+00:00,v2-small,rag-elixf--v2-small,5.18,0.0015868000000000002,3399.0,142.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:39.694383400+00:00,v2-small,rag-elixf--v2-small,4.89,0.0014188,2855.0,173.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:39.694383400+00:00,v2-small,rag-elixf--v2-small,6.53,0.0012496,2548.0,144.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:40.675492800+00:00,v2-small,rag-elixf--v2-small,5.42,0.0013364000000000002,2701.0,160.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:40.857181100+00:00,v2-small,rag-elixf--v2-small,6.74,0.001642,3413.0,173.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:40.857181100+00:00,v2-small,rag-elixf--v2-small,6.85,0.0014732000000000002,3119.0,141.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:41.673069800+00:00,v2-small,rag-elixf--v2-small,3.25,0.0005484,1347.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:41.673069800+00:00,v2-small,rag-elixf--v2-small,6.13,0.0014428000000000002,2947.0,165.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:42.605038+00:00,v2-small,rag-elixf--v2-small,5.92,0.0012996000000000001,2793.0,114.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:42.611397+00:00,v2-small,rag-elixf--v2-small,2.81,0.0005316,1305.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:44.086617900+00:00,v2-small,rag-elixf--v2-small,4.42,0.0005244000000000001,1287.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:44.169744300+00:00,v2-small,rag-elixf--v2-small,7.21,0.0015668000000000001,3337.0,145.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:44.623066600+00:00,v2-small,rag-elixf--v2-small,4.39,0.0004384000000000001,1072.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:45.198666400+00:00,v2-small,rag-elixf--v2-small,7.81,0.0016276,3413.0,164.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:45.198666400+00:00,v2-small,rag-elixf--v2-small,4.68,0.00047880000000000004,1173.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:45.716733200+00:00,v2-small,rag-elixf--v2-small,4.97,0.0014524000000000002,2951.0,170.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:46.622414500+00:00,v2-small,rag-elixf--v2-small,5.34,0.00103,2075.0,125.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:47.672497+00:00,v2-small,rag-elixf--v2-small,4.96,0.00111,2395.0,95.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:47.672497+00:00,v2-small,rag-elixf--v2-small,5.25,0.001048,2032.0,147.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:48.785350100+00:00,v2-small,rag-elixf--v2-small,4.77,0.0015960000000000002,3474.0,129.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:49.607096100+00:00,v2-small,rag-elixf--v2-small,5.13,0.0013772,3019.0,106.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:49.654351600+00:00,v2-small,rag-elixf--v2-small,5.13,0.0014724,2989.0,173.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:49.654351600+00:00,v2-small,rag-elixf--v2-small,7.3,0.0012456000000000004,2498.0,154.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:50.620528800+00:00,v2-small,rag-elixf--v2-small,5.71,0.0013652,2841.0,143.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:51.613395900+00:00,v2-small,rag-elixf--v2-small,6.83,0.0017884,3687.0,196.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:52.610185100+00:00,v2-small,rag-elixf--v2-small,5.22,0.00132,2664.0,159.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:53.812433600+00:00,v2-small,rag-elixf--v2-small,5.97,0.0015868000000000002,3399.0,142.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:53.812433600+00:00,v2-small,rag-elixf--v2-small,6.77,0.00164,3412.0,172.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:54.605757400+00:00,v2-small,rag-elixf--v2-small,8.3,0.0014852,3125.0,147.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:54.605757400+00:00,v2-small,rag-elixf--v2-small,5.73,0.0013628,2827.0,145.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:55.681112400+00:00,v2-small,rag-elixf--v2-small,2.93,0.000554,1361.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:55.681112400+00:00,v2-small,rag-elixf--v2-small,6.25,0.0015808,3344.0,152.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:56.684826100+00:00,v2-small,rag-elixf--v2-small,6.73,0.0014128,2932.0,150.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:56.684826100+00:00,v2-small,rag-elixf--v2-small,5.79,0.0013476,2817.0,138.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:56.684826100+00:00,v2-small,rag-elixf--v2-small,3.4,0.0005316,1305.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:57.584491400+00:00,v2-small,rag-elixf--v2-small,3.12,0.0004904,1202.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:35:57.691950800+00:00,v2-small,rag-elixf--v2-small,4.34,0.0005244000000000001,1287.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-pgzgz,,,2026-11-13 20:35:58.806715200+00:00,v2-small,rag-elixf--v2-small,3.74,0.00047800000000000007,1171.0,6.0,6.0,self-rag refusal,True,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:59.257550100+00:00,v2-small,rag-elixf--v2-small,10.68,0.0013664000000000003,2716.0,175.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:35:59.257550100+00:00,v2-small,rag-elixf--v2-small,6.69,0.0016036,3401.0,152.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:36:01.597952500+00:00,v2-small,rag-elixf--v2-small,5.63,0.0014924,2971.0,190.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:36:01.597952500+00:00,v2-small,rag-elixf--v2-small,5.26,0.00103,2075.0,125.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:36:02.748476600+00:00,v2-small,rag-elixf--v2-small,5.24,0.0012596,2505.0,161.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:36:03.600830500+00:00,v2-small,rag-elixf--v2-small,6.67,0.0010400000000000001,2028.0,143.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:36:03.600830500+00:00,v2-small,rag-elixf--v2-small,6.65,0.001128,2404.0,104.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-pgzgz,,,2026-11-13 20:36:04.607824600+00:00,v2-small,rag-elixf--v2-small,5.99,0.0013692,2843.0,145.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-pgzgz,,,2026-11-13 20:36:05.561473900+00:00,v2-small,rag-elixf--v2-small,7.66,0.0014704,2988.0,172.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:36:05.639598800+00:00,v2-small,rag-elixf--v2-small,7.24,0.0014032,3032.0,119.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-pgzgz,,,2026-11-13 20:36:07.556352300+00:00,v2-small,rag-elixf--v2-small,5.39,0.0015868000000000002,3399.0,142.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:36:07.624217700+00:00,v2-small,rag-elixf--v2-small,5.7,0.0014732000000000002,3119.0,141.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-pgzgz,,,2026-11-13 20:36:08.666507100+00:00,v2-small,rag-elixf--v2-small,5.85,0.00132,2664.0,159.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:36:08.682128500+00:00,v2-small,rag-elixf--v2-small,6.62,0.0016380000000000001,3411.0,171.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-pgzgz,,,2026-11-13 20:36:10.385675300+00:00,v2-small,rag-elixf--v2-small,5.58,0.001582,3467.0,122.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:36:10.800491200+00:00,v2-small,rag-elixf--v2-small,5.24,0.0015788,3343.0,151.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:36:10.916445900+00:00,v2-small,rag-elixf--v2-small,10.3,0.0018604,3723.0,232.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-pgzgz,,,2026-11-13 20:36:11.530069100+00:00,v2-small,rag-elixf--v2-small,7.63,0.0013884000000000001,2727.0,186.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:36:11.652481+00:00,v2-small,rag-elixf--v2-small,6.26,0.0014248000000000002,2938.0,156.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:36:11.652481+00:00,v2-small,rag-elixf--v2-small,8.67,0.0013808000000000002,2836.0,154.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-7dvw7,,,2026-11-13 20:36:12.690687200+00:00,v2-small,rag-elixf--v2-small,7.01,0.0012996000000000001,2793.0,114.0,8.0,none,False,False
+ask,rag-elixf--v2-small-6546d494bc-prthb,,,2026-11-13 20:36:13.873645100+00:00,v2-small,rag-elixf--v2-small,5.82,0.0016256,3412.0,163.0,8.0,none,False,False

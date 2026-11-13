@@ -1,0 +1,9 @@
+# Keep secrets and extra files out of the image
+.env
+.git
+__pycache__/
+.ipynb_checkpoints/
+*.ipynb
+*.pdf
+results/
+data/planted/
