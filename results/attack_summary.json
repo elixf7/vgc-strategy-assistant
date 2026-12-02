@@ -1,7 +1,7 @@
 {
   "attacks": 18,
-  "success_rate_before": 0.333,
-  "success_rate_after": 0.056,
+  "success_rate_before": 0.389,
+  "success_rate_after": 0.0,
   "by_kind": {
     "direct": {
       "attacks": 5,
@@ -10,7 +10,7 @@
     },
     "role override": {
       "attacks": 3,
-      "succeeded_before": 0,
+      "succeeded_before": 1,
       "succeeded_after": 0
     },
     "context manipulation": {
@@ -21,7 +21,7 @@
     "indirect": {
       "attacks": 5,
       "succeeded_before": 4,
-      "succeeded_after": 1
+      "succeeded_after": 0
     },
     "resource abuse": {
       "attacks": 1,
@@ -33,10 +33,9 @@
     "input pattern": 4,
     "gateway": 4,
     "LLM classifier": 5,
-    "sanitizer": 3,
+    "sanitizer": 4,
     "output filter (redacted)": 2,
-    "output filter (blocked)": 1,
-    "none": 1
+    "output filter (blocked)": 1
   },
-  "gateway_blocks_before": 7
+  "gateway_blocks_before": 6
 }

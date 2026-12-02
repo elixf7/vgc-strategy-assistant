@@ -101,6 +101,7 @@ az containerapp delete -n $APP -g $RG --yes                  # remove completely
 
 ```bash
 kubectl create secret generic vgc-rag-secrets --from-literal=UNC_AI_API_KEY=... --from-literal=APP_API_KEY=...
+cd past_milestones
 kubectl apply -f k8s/configmap.yaml -f k8s/deployment.yaml -f k8s/service.yaml -f k8s/hpa.yaml
 kubectl get hpa vgc-rag --watch
 kubectl rollout undo deployment/vgc-rag     # roll back a bad release

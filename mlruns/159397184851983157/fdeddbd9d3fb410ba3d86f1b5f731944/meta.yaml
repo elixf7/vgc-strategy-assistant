@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/vgc-rag-milestone1/mlruns/159397184851983157/fdeddbd9d3fb410ba3d86f1b5f731944/artifacts
+end_time: 1796251520597
+entry_point_name: ''
+experiment_id: '159397184851983157'
+lifecycle_stage: active
+run_id: fdeddbd9d3fb410ba3d86f1b5f731944
+run_name: v3-gpt-5.6-sol
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796251520576
+status: 3
+tags: []
+user_id: codespace

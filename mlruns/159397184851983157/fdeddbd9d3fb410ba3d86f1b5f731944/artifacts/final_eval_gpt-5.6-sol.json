@@ -1,0 +1,13 @@
+{
+  "hit_rate": 1.0,
+  "avg_chars": 4750.15,
+  "precision_at_k": 0.7400000000000002,
+  "answered_rate": 1.0,
+  "avg_judged_score": 4.95,
+  "out_of_scope_declined": 1.0,
+  "avg_seconds": 7.8205,
+  "avg_cost": 0.0203595,
+  "reference_answered_rate": 1.0,
+  "reference_similarity": 0.844062257387136,
+  "hallucination_rate": 0.0
+}

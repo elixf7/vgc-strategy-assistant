@@ -28,7 +28,7 @@ ENV PATH="/opt/venv/bin:$PATH" PYTHONUNBUFFERED=1
 WORKDIR /app
 
 # Copy only what the API needs: the pipeline code and the strategy guides (no .env, no results)
-COPY rag_system.py security.py secure_rag.py app.py ./
+COPY rag_system.py security.py secure_rag.py cost.py app.py ./
 COPY data/vgc_docs ./data/vgc_docs
 
 # Run as a regular user instead of root, a basic container security practice

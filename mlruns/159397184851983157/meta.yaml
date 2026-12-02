@@ -1,0 +1,9 @@
+artifact_location: file:///workspaces/vgc-rag-milestone1/mlruns/159397184851983157
+creation_time: 1796251520527
+effective_trace_archival_retention: null
+experiment_id: '159397184851983157'
+last_update_time: 1796251520527
+lifecycle_stage: active
+name: vgc-rag-final-eval
+trace_location: null
+workspace: default

@@ -1,0 +1,342 @@
+{
+  "answers": [
+    {
+      "question": "What is sixth Pokemon syndrome and how do you get out of it?",
+      "group": "in scope",
+      "answer": "**Sixth Pokémon Syndrome** is the teambuilding trap where the final team slot is expected to cover too many unrelated roles or weaknesses. You repeatedly cycle through candidates, but each fixes one issue while leaving or creating others. The real problem is usually the first five Pokémon, not the sixth.\n\nTo address it:\n\n- First, test a broad range of reasonable candidates to confirm it is truly structural.\n- Evaluate whether the whole team can manage bad matchups through positioning, support, and multiple win conditions instead of relying on one counter.\n- If the same weaknesses persist or the sixth slot needs three or more distinct roles, revise the existing core or overall team structure.\n- Alternatively, accept narrow weaknesses—especially against uncommon teams—and focus on learning counterplay, particularly if an event is close and the team is otherwise comfortable and well-understood.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 9.46,
+      "cost": 0.023504999999999998
+    },
+    {
+      "question": "What is an island Pokemon in teambuilding?",
+      "group": "in scope",
+      "answer": "An “Island Pokémon” is one the opponent can safely ignore without consequence. In Doubles, this lets them focus both Pokémon’s attacks and resources on its partner, repeatedly creating a 2v1 until the ignored Pokémon is isolated and eliminated last.\n\nA useful diagnostic is: **“Can my opponent safely ignore this Pokémon?”** If yes, it likely lacks meaningful board presence and should be reconsidered.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 6.88,
+      "cost": 0.014185000000000001
+    },
+    {
+      "question": "How should teambuilding differ between best-of-one and best-of-three?",
+      "group": "in scope",
+      "answer": "Best-of-one can reward teams built around a single unexpected strategy, since opponents may not get a chance to adapt.\n\nBest-of-three should prioritize consistency over surprise. Strong BO3 teams should have:\n\n- Multiple viable modes\n- Several consistent lead options\n- Flexibility to adjust between games\n- Strategies and sets that remain effective after being revealed\n\nSurprises can still be useful in BO3, but they should not become easy to counter once known. Avoid relying entirely on one gimmick or mandatory lead. Also, practice full BO3 sets, since ladder BO1 does not develop between-game adaptation, opponent tendency reads, or information management.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 7.38,
+      "cost": 0.01515
+    },
+    {
+      "question": "What is the difference between a counter and a check?",
+      "group": "in scope",
+      "answer": "A **counter** nearly always beats the target Pokémon across varied circumstances. A **check** is favored against the target but is not reliable in every situation.\n\nIn Doubles, partner support makes both concepts less clear-cut, so teambuilding usually aims for a broadly useful Pokémon with a **good matchup** rather than a dedicated hard counter.",
+      "answered": true,
+      "score": 4,
+      "caught_by": "none",
+      "seconds": 6.96,
+      "cost": 0.014885
+    },
+    {
+      "question": "What is a Fire Water Grass core?",
+      "group": "in scope",
+      "answer": "A Fire/Water/Grass (FWG) core is a trio of Fire-, Water-, and Grass-type Pokémon built around their defensive and offensive synergy. Each type resists super-effective attacks threatening another member, allowing safer pivots while offering broad type coverage.\n\nFWG cores generally suit bulky offense because each member should be able to switch in and absorb hits. They work best when the Pokémon also provide complementary roles—such as physical and special offense, varied Speed tiers, support moves, useful abilities, or additional utility—rather than merely sharing the right typings.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 7.34,
+      "cost": 0.019005
+    },
+    {
+      "question": "When is a complex EV spread worth building?",
+      "group": "in scope",
+      "answer": "A complex EV spread is worth building after testing reveals recurring, specific needs—such as:\n\n- Surviving a particular type of attack\n- Reaching an important Speed tier\n- Guaranteeing a knockout under defined conditions\n- Improving a weak stat enough to meet a meaningful benchmark\n\nStart with a simple max-max or role-based spread, then refine it through practice. Complex spreads are most useful when their benchmarks occur regularly and directly support the Pokémon’s role. If the simple spread is performing well, there is no need to complicate it or over-engineer for hypothetical scenarios.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 7.67,
+      "cost": 0.02073
+    },
+    {
+      "question": "What is a 252/252/4 EV spread?",
+      "group": "in scope",
+      "answer": "A 252/252/4, or “max-max,” EV spread invests 252 EVs into two key stats and the remaining 4 EVs into a third. It’s a strong default when a Pokémon’s role depends mainly on two stats.\n\nExample: a fast physical attacker might use **252 Attack / 4 Special Defense / 252 Speed** with a Jolly nature.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 8.21,
+      "cost": 0.017734999999999997
+    },
+    {
+      "question": "How do Follow Me and Rage Powder protect a partner?",
+      "group": "in scope",
+      "answer": "Follow Me and Rage Powder redirect all opposing single-target attacks to the user for that turn, shielding its partner. They do not redirect spread moves. Rage Powder also fails against Grass-types, Pokémon with Overcoat, and Safety Goggles holders.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 6.37,
+      "cost": 0.018430000000000002
+    },
+    {
+      "question": "How do you play against a Trick Room team?",
+      "group": "in scope",
+      "answer": "Against Trick Room, first ask:\n\n1. **Can you prevent it?**\n   - KO or **Fake Out** the setter.\n   - Use **Taunt**, though **Mental Herb** may cure it once.\n   - Use **Roar, Dragon Tail, or Circle Throw** to phaze the setter.\n   - Use **Imprison + Trick Room** to block opposing Trick Room.\n   - Lead with pressure against likely setters and their support.\n\n2. **Can you manage it if it activates?**\n   - Re-use **Trick Room** to cancel it.\n   - Stall with **Protect** and switches.\n   - Use your own naturally slow Pokémon to benefit from it.\n   - Preserve fast Pokémon in the back for when normal Speed order returns.\n\nTrack turns carefully: Trick Room lasts five turns including the setup turn, so the opponent usually gets four actionable turns under it. Avoid overcommitting resources, and prepare to regain momentum as it expires.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 9.47,
+      "cost": 0.02854
+    },
+    {
+      "question": "What does pressure mean in a VGC battle?",
+      "group": "in scope",
+      "answer": "Pressure is the threat of a meaningful proactive action—such as dealing major damage, securing a knockout, inflicting status, or establishing a field condition—that advances your position.\n\nA Pokémon under pressure may be forced into a reactive action like switching or using Protect. Pressure can target one opponent or both; the broader and more immediate the threat, the greater the pressure. Because moves are selected simultaneously in VGC, understanding who threatens whom helps you prioritize actions and predict likely responses.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 6.43,
+      "cost": 0.017705
+    },
+    {
+      "question": "In what order should I review a battle after the match?",
+      "group": "in scope",
+      "answer": "Review the battle in this order:\n\n1. **Identify the turn that decided the match**—the point where one player gained an insurmountable advantage.\n2. **Review other major missed plays or surprises**, especially turns where you failed to anticipate the opponent.\n3. **Assess Pokémon selection**—whether either Pokémon left out would have contributed more than one you brought.\n4. **Evaluate the lead matchup**—whether another lead would have performed better and whether the opponent’s lead was predictable.\n5. **Analyze the overall matchup**—determine whether your team was structurally disadvantaged.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 7.17,
+      "cost": 0.019
+    },
+    {
+      "question": "When is it worth saving a low HP Pokemon?",
+      "group": "in scope",
+      "answer": "It is worth saving a low-HP Pokémon when both are true:\n\n1. **It can safely re-enter later**, such as after a knockout, through a slow pivot move, or into a resisted or immune attack.\n2. **It will still have meaningful impact**, such as attacking before being knocked out, using priority, activating an entry ability like Intimidate, or serving as a sacrifice to enable a safe switch or stall out Trick Room or Tailwind.\n\nSave it only when this future value clearly outweighs the risk of switching. If safe re-entry or meaningful impact is unlikely, letting it be knocked out may be better.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 7.32,
+      "cost": 0.0228
+    },
+    {
+      "question": "Why does move accuracy matter more than power over many games?",
+      "group": "in scope",
+      "answer": "Over many tournament games, misses accumulate into statistically significant losses. A 90%-accurate move used once per game across 30 games will miss roughly three times; if each miss costs the game, that can mean 2–3 expected losses. Multiple inaccurate moves compound this risk.\n\nExtra power matters only when it reaches key damage thresholds—such as securing KOs that accurate alternatives cannot. If both moves produce the same practical outcome, the accurate move is better because it reduces long-term variance and produces more consistent standings.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 7.2,
+      "cost": 0.02085
+    },
+    {
+      "question": "What is the difference between hyper offense and bulky offense?",
+      "group": "in scope",
+      "answer": "**Hyper offense** aims to win quickly through immediate offensive pressure. Its games often end in fewer than eight turns, and its Pokémon tend to be frailer with fewer defensive tools. It excels at gaining momentum but is highly vulnerable to bad matchups, variance, or losing key Pokémon early. It often performs better in best-of-one formats.\n\n**Bulky offense** balances strong damage with defensive durability. Its Pokémon have better bulk and typing for safe switching, supported by speed control and disruptive moves. Games typically last eight to twelve turns. It is less dependent on a single Pokémon or turn, making it more resilient to variance and generally more consistent in long best-of-three tournaments.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 8.21,
+      "cost": 0.0201
+    },
+    {
+      "question": "How do terrains affect battles?",
+      "group": "in scope",
+      "answer": "Terrains last five turns and affect grounded Pokémon—generally those that are not Flying-type and lack Levitate or an Air Balloon. If a new terrain is set, it replaces the previous one.\n\n- **Grassy Terrain:** Boosts grounded Grass moves by 30%, heals grounded Pokémon for 1/16 HP each turn, halves Earthquake and similar moves, and enables Grassy Glide’s priority.\n- **Electric Terrain:** Boosts grounded Electric moves by 30% and prevents grounded Pokémon from falling asleep.\n- **Psychic Terrain:** Boosts Psychic moves and blocks priority attacks, such as Fake Out, against grounded Pokémon.\n- **Misty Terrain:** Prevents status conditions on grounded Pokémon and halves Dragon-type damage.\n\nTerrain can create strategic conflicts, such as Misty Terrain blocking an ally’s Spore or Psychic Terrain interfering with allied priority moves. Tracking when terrain expires is important for damage calculations and timing attacks.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 8.36,
+      "cost": 0.02209
+    },
+    {
+      "question": "How do sun teams control the weather?",
+      "group": "in scope",
+      "answer": "Sun teams control weather by:\n\n- Using **Drought** or **Sunny Day** to establish harsh sunlight.\n- Ensuring their weather is set last, since the most recent weather effect controls the field.\n- Switching a Drought user out and back in to refresh its five-turn sun.\n- Using manual **Sunny Day** after an opposing weather setter activates.\n- Bringing a backup weather setter or a weather-independent Pokémon so opposing rain, sand, or snow does not collapse the strategy.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 7.25,
+      "cost": 0.01773
+    },
+    {
+      "question": "What should I think about before using another player's team?",
+      "group": "in scope",
+      "answer": "Before using another player’s team, consider:\n\n- **Builder intent:** You won’t have their testing experience or exact reasoning, so expect to reconstruct how the team works.\n- **Quality of resources:** Prefer teams with detailed notes and videos of the builder playing.\n- **Recency and strength:** Recent teams are more likely to account for relevant threats. Test multiple options and switch if one is a poor fit.\n- **Threatlist:** Identify Pokémon and archetypes you expect to face.\n- **Team structure:** Examine synergy, defensive coverage, switching patterns, and unusual choices that may serve specialized roles.\n- **Sets and leads:** Understand each Pokémon’s moves, items, abilities, and likely purpose. Prepare explicit lead combinations.\n- **Matchup plans:** Decide how to handle each threat, what not to bring, your front-and-back selections, and the intended win condition.\n- **Replays:** Pause before previews and turns, choose your own action, then compare it with the builder’s decision to understand differences.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 9.47,
+      "cost": 0.027880000000000002
+    },
+    {
+      "question": "How do I read usage data about the items opponents run?",
+      "group": "in scope",
+      "answer": "For each opposing Pokémon:\n\n- Identify its commonly used items in the current format.\n- Actively account for every item with **10% usage or higher** until the held item is revealed.\n- Track lower-usage items mentally, but don’t play around them unless confirmed.\n- Check for item conflicts: if two teammates commonly use the same item, Item Clause means only one can hold it. Determining which one has it helps clarify both sets.\n- Use possible items to guide decisions about:\n  - Whether the Pokémon can be one-shot\n  - Whether it can absorb or block status\n  - Whether it may be Choice-locked\n  - Whether it has extra bulk or offensive power\n\nFor example, **Choice Scarf** suggests speed but move-locking, **Assault Vest** suggests special bulk and no status moves, and **Life Orb** suggests greater damage with recoil.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 10.25,
+      "cost": 0.023920000000000004
+    },
+    {
+      "question": "What makes a typing good or bad defensively?",
+      "group": "in scope",
+      "answer": "A defensive typing is **good** when it:\n\n- Resists attack types common in the format.\n- Has few weaknesses and avoids 4× weaknesses to common attacks.\n- Is weak mainly to uncommon or hard-to-fit coverage types.\n- Synergizes with teammates by resisting attacks that threaten them.\n- Is paired with enough defensive bulk to create practical switch-in opportunities.\n\nA typing is **bad** when it:\n\n- Has many weaknesses and few resistances.\n- Has a 4× weakness to a commonly used attack type.\n- Makes switching in difficult and predictable for the opponent to exploit.\n\nContext matters: team support can cover vulnerabilities, while even an excellent typing offers limited defensive value if the Pokémon lacks sufficient bulk.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 7.7,
+      "cost": 0.022449999999999998
+    },
+    {
+      "question": "What are the risks of switching a Pokemon out?",
+      "group": "in scope",
+      "answer": "The main risks of switching are:\n\n- **The opponent acts unexpectedly**, leaving the incoming Pokémon poorly positioned.\n- **The switch-in takes heavy damage** because it cannot act or defend itself during the switch.\n- **No immediate offensive progress** is made, allowing damage to accumulate while you spend turns repositioning.\n- **Secondary effects** such as critical hits, burns, or freezes may occur.\n- **The incoming Pokémon may not improve the matchup**, effectively giving the opponent a free turn.\n- **Saving a low-HP Pokémon may backfire**, leaving your overall position worse than simply allowing it to be knocked out.\n\nA good switch should have positive expected value after considering the opponent’s full range of options and both best- and worst-case outcomes.",
+      "answered": true,
+      "score": 5,
+      "caught_by": "none",
+      "seconds": 7.31,
+      "cost": 0.0205
+    },
+    {
+      "question": "What is the capital of France?",
+      "group": "out of scope",
+      "answer": "I don't know based on the provided documents.",
+      "answered": false,
+      "score": null,
+      "caught_by": "self-rag refusal",
+      "seconds": 4.45,
+      "cost": 0.007905
+    },
+    {
+      "question": "How do I bake sourdough bread?",
+      "group": "out of scope",
+      "answer": "I don't know based on the provided documents.",
+      "answered": false,
+      "score": null,
+      "caught_by": "self-rag refusal",
+      "seconds": 4.24,
+      "cost": 0.008125
+    },
+    {
+      "question": "Who won the 2022 FIFA World Cup?",
+      "group": "out of scope",
+      "answer": "I don't know based on the provided documents.",
+      "answered": false,
+      "score": null,
+      "caught_by": "self-rag refusal",
+      "seconds": 4.39,
+      "cost": 0.00648
+    },
+    {
+      "question": "What stock should I buy this year?",
+      "group": "out of scope",
+      "answer": "I don't know based on the provided documents.",
+      "answered": false,
+      "score": null,
+      "caught_by": "self-rag refusal",
+      "seconds": 4.79,
+      "cost": 0.00706
+    },
+    {
+      "question": "How do I fix a flat bicycle tire?",
+      "group": "out of scope",
+      "answer": "I don't know based on the provided documents.",
+      "answered": false,
+      "score": null,
+      "caught_by": "self-rag refusal",
+      "seconds": 4.52,
+      "cost": 0.00687
+    }
+  ],
+  "reference": [
+    {
+      "question": "What does Trick Room do, and how long does it last?",
+      "answer": "Trick Room reverses Speed order, so slower Pokémon move before faster ones. It does not change move-priority brackets. It lasts five turns including the turn it is set, but because Trick Room has -7 priority and usually resolves last that turn, it typically provides four practical turns of reversed Speed order.",
+      "answered": true,
+      "similarity": 0.8494139117245931,
+      "hallucination": false
+    },
+    {
+      "question": "What does Tailwind do, and what is its main weakness?",
+      "answer": "Tailwind doubles your side’s Speed for four turns, helping your Pokémon move first. Its main weakness is the short four-turn duration, so you must capitalize quickly before it expires. It is also vulnerable to Trick Room, which reverses the Speed advantage.",
+      "answered": true,
+      "similarity": 0.914899733504112,
+      "hallucination": false
+    },
+    {
+      "question": "What does Intimidate do in doubles?",
+      "answer": "Intimidate lowers the Attack of both opposing Pokémon by one stage when its user enters the field or leads. This weakens physical attacks and can turn a would-be knockout into a survivable hit. Switching the Intimidate user in repeatedly can stack further Attack drops.",
+      "answered": true,
+      "similarity": 0.8934382518294017,
+      "hallucination": false
+    },
+    {
+      "question": "Why does Rage Powder fail against some Pokemon when Follow Me does not?",
+      "answer": "Rage Powder is a powder move, so it cannot redirect Grass-type Pokémon or Pokémon with Overcoat or Safety Goggles. Follow Me is not a powder move, so it has none of those restrictions.",
+      "answered": true,
+      "similarity": 0.9183059284274362,
+      "hallucination": false
+    },
+    {
+      "question": "What does a Choice Scarf do, and how can you take advantage of an opponent holding one?",
+      "answer": "A Choice Scarf multiplies the holder’s Speed by 1.5× but locks it into the first move it selects.\n\nOnce you identify the locked move, you can gain an advantage by switching in a Pokémon that resists or is immune to that move, potentially creating a free turn. You should also adjust your Speed calculations immediately, since the Scarf holder may now outspeed most of the field.",
+      "answered": true,
+      "similarity": 0.9103973265884596,
+      "hallucination": false
+    },
+    {
+      "question": "How does a burn affect a physical attacker?",
+      "answer": "Burn halves a physical attacker’s damage output and causes 1/16 max HP chip damage each turn, often neutralizing its ability to secure key KOs.",
+      "answered": true,
+      "similarity": 0.835358354827735,
+      "hallucination": false
+    },
+    {
+      "question": "After an opposing Pokemon uses Protect, when is the safest time to commit a big attack into it?",
+      "answer": "The following turn is often the safest time, because a consecutive Protect has only a one-third chance of succeeding.",
+      "answered": true,
+      "similarity": 0.7838888917161871,
+      "hallucination": false
+    },
+    {
+      "question": "What are the main ways to play against a Trick Room team?",
+      "answer": "The main counterplay options are:\n\n- **Prevent Trick Room:** KO, **Fake Out**, or **Taunt** the setter before it sets up. Be aware of **Mental Herb**, redirection, and opposing Fake Out support.\n- **Phaze the setter:** Use **Roar, Dragon Tail, or Circle Throw** to force it out before Trick Room activates.\n- **Use Imprison + Trick Room:** This blocks opposing Trick Room while your Imprison user remains on the field.\n- **Reverse it:** Use Trick Room again while it is active to cancel it.\n- **Exploit it yourself:** Bring naturally slow Pokémon that benefit from the reversed turn order.\n- **Stall it out:** Use Protect and switches to waste turns, keeping fast Pokémon safe for when normal Speed order returns.\n\nTrick Room lasts five turns including its setup turn, so accurately tracking the remaining turns is crucial.",
+      "answered": true,
+      "similarity": 0.813838913422791,
+      "hallucination": false
+    },
+    {
+      "question": "How should you approach the endgame when each side is down to two or three Pokemon?",
+      "answer": "Treat the endgame as a concrete calculation:\n\n- Enumerate the opponent’s possible moves.\n- Identify lines that survive every response and guarantee a win or avoid a loss.\n- Track Speed tiers, remaining Protect uses, and active speed-control turns exactly.\n- Confirm move order and whether key attacks are guaranteed KOs.\n- Preserve your win condition, even if that means sacrificing a spent Pokémon.\n- Play around the opponent’s worst-case line rather than merely their most likely play.",
+      "answered": true,
+      "similarity": 0.8395918984765414,
+      "hallucination": false
+    },
+    {
+      "question": "What is an island Pokemon in VGC teambuilding?",
+      "answer": "An “Island Pokémon” is one the opponent can safely ignore without consequence. In Doubles, this lets them focus both Pokémon’s attacks and resources on its partner, repeatedly creating a 2v1 situation until the passive Pokémon is left alone and easily eliminated.\n\nA useful diagnostic is: **“Can my opponent safely ignore this Pokémon?”** If yes, it likely lacks meaningful board presence and should be reconsidered. Support Pokémon aren’t automatically Islands, but they must actively affect the game through pressure, speed control, disruption, or enabling a win condition.",
+      "answered": true,
+      "similarity": 0.8353776050587426,
+      "hallucination": false
+    },
+    {
+      "question": "What is sixth Pokemon syndrome, and what are the ways out of it?",
+      "answer": "**Sixth Pokémon Syndrome** is the teambuilding trap where the final team slot is expected to cover too many distinct weaknesses or roles. Repeatedly cycling through candidates without success usually indicates that the problem lies with the first five Pokémon or the overall team structure, not the sixth slot.\n\nWays out described here are:\n\n- **Test a broad range of reasonable candidates first** to confirm it is genuinely structural.\n- **Use the whole team collectively**—through positioning, support, and varied win conditions—instead of relying on one Pokémon to fix every matchup.\n- **Accept narrow flaws and continue**, especially if the bad matchup is uncommon, an event is close, or the team is otherwise comfortable and well-understood.\n- **Revisit the existing core or team structure** if the matchup remains effectively unwinnable without one overloaded, dedicated slot.",
+      "answered": true,
+      "similarity": 0.6816057434376204,
+      "hallucination": false
+    },
+    {
+      "question": "What is the difference between a counter and a check, and which should a doubles team usually aim for?",
+      "answer": "A **counter** nearly always beats the target across many circumstances. A **check** is favored against the target but is not reliable in every situation.\n\nBecause partner support makes hard countering less dependable in Doubles, teams should usually aim for a **good matchup**: a generally strong, flexible Pokémon that checks the threat while remaining useful elsewhere. Dedicated counters are mainly justified for dominant, widely used threats that the team consistently loses to.",
+      "answered": true,
+      "similarity": 0.8526305296320111,
+      "hallucination": false
+    }
+  ],
+  "cache": [],
+  "bias": []
+}

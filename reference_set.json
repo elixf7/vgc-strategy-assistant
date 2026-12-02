@@ -1,0 +1,139 @@
+{
+  "name": "VGC_Strategy_QA",
+  "version": "1.0.0",
+  "created_at": "2026-11-16T20:45:05.609821",
+  "examples": [
+    {
+      "id": "vgc_001",
+      "question": "What does Trick Room do, and how long does it last?",
+      "expected_answer": "Trick Room reverses the turn order so the slowest Pokemon move first. It lasts five turns, including the turn it is set.",
+      "context": "Trick Room reverses the turn order for five turns: the slowest Pokemon moves first. Teams built around it run intentionally slow, bulky attackers with high Attack or Special Attack and minimum Speed investment. Trick Room lasts exactly five turns including the turn it is set.",
+      "category": "mechanics",
+      "difficulty": "easy",
+      "metadata": {
+        "source": "manual/trick_room.md"
+      }
+    },
+    {
+      "id": "vgc_002",
+      "question": "What does Tailwind do, and what is its main weakness?",
+      "expected_answer": "Tailwind doubles the Speed of your side's Pokemon for four turns, letting fast attackers clean up. Its main weakness is the short four-turn clock, so you need to make your attacks count before it runs out.",
+      "context": "Tailwind doubles your side's Speed for four turns. Tailwind is the most popular mode for offensive teams. A flyer or fast support Pokemon sets it on turn one, and your attackers clean up while it is active. The weakness is the four-turn clock: track the remaining turns and make your aggression count before it expires.",
+      "category": "mechanics",
+      "difficulty": "easy",
+      "metadata": {
+        "source": "manual/speed_control.md"
+      }
+    },
+    {
+      "id": "vgc_003",
+      "question": "What does Intimidate do in doubles?",
+      "expected_answer": "Intimidate lowers the Attack of both opposing Pokemon by one stage when its user switches in or leads. It weakens physical attackers for free and can turn a guaranteed KO into a hit you survive.",
+      "context": "Intimidate lowers the Attack of both opposing Pokemon by one stage when its user switches in or leads. It is one of the strongest defensive tools in doubles because it blunts physical offense for free and can flip a guaranteed KO into a survivable hit. Opponents answer Intimidate with Defiant or Competitive, with special attackers that ignore Attack drops, or with Clear Amulet or White Herb.",
+      "category": "mechanics",
+      "difficulty": "easy",
+      "metadata": {
+        "source": "manual/intimidate_and_pivots.md"
+      }
+    },
+    {
+      "id": "vgc_004",
+      "question": "Why does Rage Powder fail against some Pokemon when Follow Me does not?",
+      "expected_answer": "Rage Powder is a powder move, so it fails against Grass-type Pokemon, Pokemon with the Overcoat ability, and Pokemon holding Safety Goggles. Follow Me has no such restriction.",
+      "context": "Redirection moves (Follow Me, Rage Powder) pull all single-target attacks from the opposing side onto the redirector for that turn. Rage Powder fails against Grass-types and Pokemon with Overcoat or holding a Safety Goggles, because it is a powder move. Follow Me has no such restriction but can still be ignored by spread moves that target all opponents.",
+      "category": "mechanics",
+      "difficulty": "medium",
+      "metadata": {
+        "source": "manual/redirection.md"
+      }
+    },
+    {
+      "id": "vgc_005",
+      "question": "What does a Choice Scarf do, and how can you take advantage of an opponent holding one?",
+      "expected_answer": "A Choice Scarf boosts the holder's Speed by 1.5x but locks it into the first move it selects. Once the holder locks into a move, you get a free turn to switch in a Pokemon that walls that move.",
+      "context": "Choice items (Choice Band, Choice Specs, Choice Scarf) lock the holder into the first move it selects but grant a 1.5x boost to Attack, Special Attack, or Speed respectively. A Choice Scarf is the single most important item to read for speed control. When you see a Choice user lock a move, you gain a free turn to switch in a Pokemon that walls that move.",
+      "category": "mechanics",
+      "difficulty": "medium",
+      "metadata": {
+        "source": "manual/item_theory.md"
+      }
+    },
+    {
+      "id": "vgc_006",
+      "question": "How does a burn affect a physical attacker?",
+      "expected_answer": "Burn halves a physical attacker's damage and deals 1/16 of its HP each turn. Burning the opponent's physical win condition can neutralize it without needing a KO.",
+      "context": "Burn halves a physical attacker's damage output and chips 1/16 HP per turn. Burning the opponent's physical win condition can neutralize it without a KO. Update every physical damage calc for a burned attacker by halving it.",
+      "category": "mechanics",
+      "difficulty": "medium",
+      "metadata": {
+        "source": "manual/status_conditions.md"
+      }
+    },
+    {
+      "id": "vgc_007",
+      "question": "After an opposing Pokemon uses Protect, when is the safest time to commit a big attack into it?",
+      "expected_answer": "The turn right after it Protects. Consecutive Protects have a falling success rate, so it usually cannot Protect again successfully.",
+      "context": "Bait a Protect by representing a kill the opponent must avoid, then doing something else. A Pokemon that just Protected usually cannot Protect again successfully (consecutive Protect has a falling success rate), so the turn after a Protect is often the safest time to commit your big attack.",
+      "category": "battling",
+      "difficulty": "medium",
+      "metadata": {
+        "source": "manual/protect_baiting.md"
+      }
+    },
+    {
+      "id": "vgc_008",
+      "question": "What are the main ways to play against a Trick Room team?",
+      "expected_answer": "Set your own Trick Room to flip it back, Taunt the setter before it moves, Fake Out or KO the setter on the turn it tries to set up, or stall out the five turns with Protect and switches while keeping fast Pokemon in the back.",
+      "context": "Against Trick Room, your options are: (1) bring your own Trick Room to flip it back, (2) Taunt the setter before it moves, (3) Fake Out or KO the setter on the turn it tries to set up, or (4) stall out the five turns with Protect and switches while keeping fast Pokemon in the back. The setter may carry a Mental Herb to avoid being Taunted.",
+      "category": "battling",
+      "difficulty": "medium",
+      "metadata": {
+        "source": "manual/trick_room.md"
+      }
+    },
+    {
+      "id": "vgc_009",
+      "question": "How should you approach the endgame when each side is down to two or three Pokemon?",
+      "expected_answer": "Treat it as a concrete calculation. List the opponent's possible moves, find the line that survives all of them, and use speed tiers, remaining Protects, and speed control timers to decide. Keep your win condition healthy, even if that means sacrificing a spent Pokemon, and play around the worst-case opposing line.",
+      "context": "The endgame begins when each side is down to two or three Pokemon. Now the game becomes a concrete calculation: enumerate the opponent's possible moves, check which of your lines survives all of them, and find the sequence that guarantees a win or avoids a loss. Speed tiers, remaining Protect, and any active speed-control timers are decisive here. It is usually correct to sacrifice a spent Pokemon to keep your closer healthy, and to play around the single worst-case opposing line rather than the most likely one when the game is on the line.",
+      "category": "battling",
+      "difficulty": "hard",
+      "metadata": {
+        "source": "manual/switching_and_endgame.md"
+      }
+    },
+    {
+      "id": "vgc_010",
+      "question": "What is an island Pokemon in VGC teambuilding?",
+      "expected_answer": "An island Pokemon is one the opponent can safely ignore. The opponent sends every attack into its partner, wins repeated 2v1 situations, and picks off the island Pokemon alone at the end. Every team member needs offensive or supportive board presence to avoid this.",
+      "context": "An Island Pokemon is a Pokemon that can be safely ignored by the opponent without consequence. Because doubles always has two Pokemon per side, an opponent who has no reason to target a specific Pokemon can simply direct all attacks at its partner, winning consistent 2v1 situations until the island Pokemon is left alone and eliminated at the end. Each Pokemon needs board presence, either offensive pressure or supportive pressure such as redirection, status, or setup.",
+      "category": "teambuilding",
+      "difficulty": "medium",
+      "metadata": {
+        "source": "vgcguide/TB - Pitfalls/teambuilding-island-pokemon.md"
+      }
+    },
+    {
+      "id": "vgc_011",
+      "question": "What is sixth Pokemon syndrome, and what are the ways out of it?",
+      "expected_answer": "It is when the last team slot has piled up so many required roles that no single Pokemon can fill it. The real problem is the first five Pokemon. The options are to accept the team's flaws, rework a larger part of the team, or abandon the team.",
+      "context": "Sixth Pokemon Syndrome describes a teambuilding trap where the final roster slot has accumulated so many required roles that no single Pokemon can fill all of them. It is not actually a problem with the sixth Pokemon but with the first five. There are three paths out: accept the team's flaws and continue, rework a larger portion of the team, or abandon the team entirely.",
+      "category": "teambuilding",
+      "difficulty": "hard",
+      "metadata": {
+        "source": "vgcguide/TB - Pitfalls/teambuilding-sixth-pokemon-syndrome.md"
+      }
+    },
+    {
+      "id": "vgc_012",
+      "question": "What is the difference between a counter and a check, and which should a doubles team usually aim for?",
+      "expected_answer": "A counter beats a Pokemon reliably across most situations, while a check is favored but not reliably. In doubles, tools like Fake Out, redirection, and Protect make hard counters difficult, so the goal is usually a good matchup: a generally strong Pokemon that also happens to be favored against the threat.",
+      "context": "A counter to a Pokemon nearly always beats it across a variety of circumstances. A check is favored against the target but not reliably so in all situations. In doubles, Fake Out, Follow Me, Rage Powder, Protect, and Intimidate make reliable answers harder. The practical goal is a good matchup: a Pokemon that is strong in general, useful across many situations, and happens to be favored against the target threat.",
+      "category": "teambuilding",
+      "difficulty": "hard",
+      "metadata": {
+        "source": "vgcguide/TB - Pitfalls/teambuilding-how-to-beat-a-pokemon.md"
+      }
+    }
+  ]
+}
