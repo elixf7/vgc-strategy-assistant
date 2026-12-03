@@ -1,12 +1,12 @@
 # Privacy Review: VGC Strategy Assistant
 
-*DATA 790 Final Project | Covers version v3 on Azure Container Apps*
+*DATA 790 Final Project*
 
 ## Data the System Handles
 
 | Data | Where it goes | Stored? | Personal data? |
 |---|---|---|---|
-| The user's question | Security layers, then the UNC AI Gateway (Azure OpenAI) for embedding and answering | Only in the in-memory cache, after PII redaction, and only if it got a real answer | Only if the user types it in. Emails, phone numbers, and similar are redacted before any model call. |
+| The user's question | Security layers, then the UNC AI Gateway (Azure OpenAI) for embedding and answering | Only in the in-memory cache, after PII redaction | Only if the user types it in. Emails, phone numbers, and similar are redacted before any model call. |
 | The answer | Returned to the caller | Same in-memory cache | Output filter redacts PII before it is returned |
 | App log line per request | Azure Log Analytics | Yes | No. Version, latency, tokens, cost, and which layer acted. No question or answer text. |
 | Web server access log | Azure Log Analytics | Yes | Caller IP address and path |
@@ -26,20 +26,10 @@ Microsoft's Azure OpenAI data policy, prompts are not used to train models. No o
 - **The cache stores no PII:** questions are cleaned and redacted before they are used as a cache key or embedded.
   The cache lives only in memory and is cleared on every restart, deploy, or scale-in.
 - **Logs without content:** the app's own log lines hold metrics only, so a log leak would not expose questions.
-- **Access control:** `/ask` needs the `X-API-Key` header, and secrets are stored as Container Apps secrets.
-
-## Gaps Found in Lab 13, and Their Status
-
-| Item | Lab 13 status | Now |
-|---|---|---|
-| Consent: users are not told questions go to a third-party API | Failed | Fixed in the docs: the README has a privacy notice. The API itself does not show one. |
-| Data retention: no written policy | Failed | Written here: app and access logs follow the course Log Analytics workspace retention (the Azure default is 30 days). The cache holds data only until the replica restarts. No question text is kept anywhere else. |
 
 ## Remaining Risks
 
-- Caller IP addresses appear in the web server access logs. For a public launch these logs should be turned off or the retention shortened.
-- PII redaction is pattern based and can miss unusual formats. Edge case tests: `results/security_unit_tests.json`.
-- The course owns the Log Analytics workspace, so I cannot set a shorter retention myself.
+- PII redaction is pattern based and can miss unusual formats. 
 
 ## Privacy Notice (in the README)
 

@@ -8,7 +8,7 @@ It is security hardened, deployed on Azure with auto-scaling, monitored, and eva
 |---|---|
 | Final report | [docs/FINAL_REPORT.md](docs/FINAL_REPORT.md) (PDF: [docs/Final_Report_Fried_Eli.pdf](docs/Final_Report_Fried_Eli.pdf)) |
 | Presentation slides | [docs/Final_Presentation_Fried_Eli.pptx](docs/Final_Presentation_Fried_Eli.pptx) |
-| Live app | https://rag-elixf.icycliff-92d32f99.eastus.azurecontainerapps.io (`/ask` needs the `X-API-Key` header) |
+| Live app | https://rag-elixf.icycliff-92d32f99.eastus.azurecontainerapps.io (`/ask` needs the `X-API-Key` header). To try it in a browser, open [/docs](https://rag-elixf.icycliff-92d32f99.eastus.azurecontainerapps.io/docs). The first request after idle takes about 30 seconds while the app scales up from zero. |
 
 ## Where Each Requirement Lives
 

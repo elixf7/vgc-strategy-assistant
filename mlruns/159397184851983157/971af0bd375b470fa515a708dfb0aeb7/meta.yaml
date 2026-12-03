@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/vgc-rag-milestone1/mlruns/159397184851983157/971af0bd375b470fa515a708dfb0aeb7/artifacts
+end_time: 1796253817524
+entry_point_name: ''
+experiment_id: '159397184851983157'
+lifecycle_stage: active
+run_id: 971af0bd375b470fa515a708dfb0aeb7
+run_name: v3-human-eval
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796253817505
+status: 3
+tags: []
+user_id: codespace
